@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Rust Cheats – Undetected & Premium</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #05060a;
+      color: #f5f5f5;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .card {
+      background: #11141c;
+      border-radius: 12px;
+      max-width: 600px;
+      width: 100%;
+      padding: 32px 28px;
+      box-shadow: 0 0 40px rgba(0, 0, 0, 0.7);
+      border: 1px solid #262a38;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #1f2937;
+      color: #9ca3af;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: #9ca3af;
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+
+    .cta {
+      margin-top: 16px;
+      padding: 14px 18px;
+      border-radius: 8px;
+      border: none;
+      background: linear-gradient(135deg, #f97316, #ec4899);
+      color: #fff;
+      font-weight: bold;
+      font-size: 14px;
+      cursor: pointer;
+      width: 100%;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .cta:hover {
+      opacity: 0.9;
+    }
+
+    .disclaimer {
+      margin-top: 18px;
+      font-size: 12px;
+      color: #6b7280;
+      text-align: center;
+    }
+
+    /* Hidden truth section */
+    .truth {
+      margin-top: 24px;
+      padding: 18px 16px;
+      border-radius: 10px;
+      background: #020617;
+      border: 1px solid #f97316;
+      display: none;
+    }
+
+    .truth h2 {
+      font-size: 20px;
+      margin-bottom: 8px;
+      color: #f97316;
+    }
+
+    .truth p {
+      font-size: 14px;
+      color: #e5e7eb;
+      line-height: 1.5;
+    }
+
+    .truth ul {
+      margin-top: 10px;
+      padding-left: 18px;
+      font-size: 14px;
+    }
+
+    .truth li {
+      margin-bottom: 4px;
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 11px;
+      text-align: center;
+      color: #4b5563;
+    }
+
+    .footer a {
+      color: #f97316;
+      text-decoration: none;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">Rust “cheats” marketplace</div>
+    <h1>Premium Rust Cheats – 100% Undetected</h1>
+    <p class="subtitle">
+      Aimbot, ESP, recoil scripts, and more. Instant delivery. Private builds. “Trusted by thousands of players.”
+    </p>
+
+    <button class="cta" id="revealBtn">
+      View pricing & buy access
+    </button>
+
+    <p class="disclaimer">
+      By clicking, you agree you’re responsible for any bans, wipes, or consequences.
+    </p>
+
+    <div class="truth" id="truthBox">
+      <h2>Plot twist: cheaters are lame as hell.</h2>
+      <p>
+        If you were about to spend money to ruin other people’s games, you just got baited into a reality check.
+      </p>
+      <ul>
+        <li><strong>Earned wins</strong> feel better than botted ones.</li>
+        <li><strong>Skill</strong> is flex-worthy. Cheats aren’t.</li>
+        <li><strong>Bans</strong> are permanent. Reputations are too.</li>
+      </ul>
+      <p style="margin-top: 10px;">
+        Put that energy into learning recoil, base building, electricity, or team play instead. Being good is way
+        cooler than pretending.
+      </p>
+    </div>
+
+    <div class="footer">
+      Want to actually improve? Build legit skills, not shortcuts.
+    </div>
+  </div>
+
+  <script>
+    const btn = document.getElementById('revealBtn');
+    const truth = document.getElementById('truthBox');
+
+    btn.addEventListener('click', () => {
+      truth.style.display = 'block';
+      btn.style.display = 'none';
+    });
+  </script>
+</body>
+</html>
